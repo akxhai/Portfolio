@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Akshai Thankachan — Software Engineer & AI/ML Portfolio</title>
+    <meta
+      name="description"
+      content="Portfolio of Akshai Thankachan, a Computer Science undergraduate focused on backend engineering, AI/ML, and data-driven applications like Querycraft and EnerDome."
+    />
+    <meta property="og:title" content="Akshai Thankachan — Software Engineer & AI/ML Portfolio" />
+    <meta
+      property="og:description"
+      content="Explore case studies, architecture notes, and technical writing on FastAPI, React, TypeScript, SQL validation, and data-driven systems."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Akshai Thankachan" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Akshai Thankachan — Software Engineer & AI/ML Portfolio" />
+    <meta
+      name="twitter:description"
+      content="Computer Science undergraduate building reliable backend systems, AI/ML tools, and data-driven web applications."
+    />
+    <meta name="theme-color" content="#101214" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem('portfolio-theme');
+          var theme = stored === 'light' || stored === 'dark' ? stored : 'dark';
+          var root = document.documentElement;
+          if (theme === 'dark') {
+            root.classList.add('dark');
+          } else {
+            root.classList.remove('dark');
+          }
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) meta.setAttribute('content', theme === 'dark' ? '#101214' : '#F6F6F3');
+        } catch (e) {}
+      })();
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Akshai Thankachan",
+        "email": "mailto:akshaithankachan24@gmail.com",
+        "jobTitle": "Computer Science & Engineering Student",
+        "affiliation": {
+          "@type": "CollegeOrUniversity",
+          "name": "College of Engineering Kidangoor"
+        },
+        "knowsAbout": [
+          "Python",
+          "SQL",
+          "React",
+          "TypeScript",
+          "FastAPI",
+          "Machine Learning",
+          "SQLite",
+          "MongoDB",
+          "AWS"
+        ]
+      }
+    </script>
+  </head>
+  <body class="antialiased selection:bg-[#B5F36D] selection:text-[#101214]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
